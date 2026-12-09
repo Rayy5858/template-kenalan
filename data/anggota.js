@@ -17,6 +17,9 @@
  *
  *  ATURAN PENULISAN (penting!)
  *  - Tulisan selalu di dalam tanda kutip "...".
+ *  - Butuh tanda kutip di dalam tulisan (misalnya di motto)? Pakai kutip satu:
+ *      motto: "Kata ibu: 'jangan menyerah'",
+ *    Kutip dua di dalam kutip dua membuat seluruh daftar tidak terbaca.
  *  - Setiap orang dibungkus { ... } dan diakhiri koma: },
  *  - Untuk menambah orang: salin satu baris lengkap, tempel di bawahnya,
  *    lalu ganti isinya.

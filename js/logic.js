@@ -12,7 +12,7 @@
     pesanTidakKetemu: 'Nama itu belum ada di sini. Coba cek lagi ejaannya, ya!',
     teksPenutup: 'Sampai jumpa!',
     urutkanNama: false,
-    label: { peran: 'Peran', tag: 'Tag', hobi: 'Hobi', motto: 'Motto' },
+    label: { tag: 'Tag', hobi: 'Hobi' },
     warna: { utama: '#FFC94A', aksen: '#7BA7FF', latar: '#FFF6E5' }
   };
 

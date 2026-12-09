@@ -2,7 +2,7 @@ const test = require('node:test');
 const assert = require('node:assert/strict');
 const { cardHTML } = require('../js/cards.js');
 
-const LBL = { peran: 'Peran', tag: 'Tag', hobi: 'Hobi', motto: 'Motto' };
+const LBL = { tag: 'Tag', hobi: 'Hobi' };
 const lengkap = {
   nama: 'Rina Amalia', panggilan: 'Rina', peran: 'Ketua', tag: ['Musik', 'Masak'],
   hobi: [{ emoji: '📷', teks: 'Foto' }, { emoji: '🎧', teks: 'Musik' }], motto: 'pelan-pelan asal sampai', foto: '',

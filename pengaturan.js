@@ -47,13 +47,12 @@ globalThis.PENGATURAN = {
   // Tulis true atau false TANPA tanda kutip.
   urutkanNama: false,
 
-  // Nama kolom kartu. Dibacakan oleh aplikasi pembaca layar untuk
-  // pengunjung tunanetra, jadi isi dengan kata yang jelas.
+  // Nama daftar tag dan daftar hobi di kartu. Tidak terlihat di layar, tapi
+  // dibacakan oleh aplikasi pembaca layar untuk pengunjung tunanetra,
+  // jadi isi dengan kata yang jelas. Contoh: tag: "Keahlian", hobi: "Kegemaran".
   label: {
-    peran: "Peran",
     tag: "Tag",
     hobi: "Hobi",
-    motto: "Motto",
   },
 
   // Warna website, ditulis dengan kode warna: tanda # lalu 6 huruf/angka.

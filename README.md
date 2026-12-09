@@ -28,6 +28,10 @@ Biarkan tab ini terbuka; nanti kamu tinggal menekan **F5** untuk melihat perubah
 Buka `pengaturan.js` dengan **Notepad** (klik kanan → Open with → Notepad) atau
 aplikasi pengedit teks lain. Ganti tulisan di dalam tanda kutip:
 
+> **Pakai Mac?** Buka dengan **TextEdit**, pilih menu **Format → Make Plain Text**, lalu
+> matikan **Edit → Substitutions → Smart Quotes**. Tanpa itu, tanda kutip berubah jadi
+> kutip miring dan website tidak bisa membaca filenya.
+
 | Baris | Artinya | Contoh |
 |---|---|---|
 | `namaGrup` | Nama grup, tampil besar di atas dan bawah | `"Klub Baca Senja"` |
@@ -39,7 +43,7 @@ aplikasi pengedit teks lain. Ganti tulisan di dalam tanda kutip:
 | `pesanTidakKetemu` | Pesan kalau nama yang dicari tidak ada | |
 | `teksPenutup` | Kalimat paling bawah | `"Sampai jumpa!"` |
 | `urutkanNama` | `false` = urutan sesuai file data, `true` = urut A–Z | `false` |
-| `label` | Nama kolom kartu untuk pembaca layar (tunanetra) | `peran: "Jabatan"` |
+| `label` | Nama daftar tag dan hobi, dibacakan untuk pengunjung tunanetra | `hobi: "Kegemaran"` |
 | `warna` | Warna `utama`, `aksen`, `latar`, dalam kode `#RRGGBB` | `"#FF9EAA"` |
 
 Simpan (**Ctrl+S**), lalu tekan **F5** di browser.
@@ -58,6 +62,8 @@ Buka `data/anggota.js`. Satu orang = satu baris seperti ini:
 - **Menambah orang:** salin satu baris lengkap, tempel di bawahnya, lalu ganti isinya.
 - **Menghapus orang:** hapus satu baris lengkapnya.
 - Semua tulisan harus di dalam tanda kutip `"..."`, dan setiap baris diakhiri `},`
+- Butuh tanda kutip di dalam tulisan? Pakai kutip satu: `motto: "Kata ibu: 'jangan menyerah'"`.
+  Kutip dua di dalam kutip dua membuat seluruh daftar tidak terbaca.
 - `tag` boleh 0–4 kata, `hobi` 0–3. Kolom yang dikosongkan (`""` atau `[]`) tidak tampil.
 - Motto sebaiknya tidak lebih dari 80 huruf supaya kartunya rapi.
 

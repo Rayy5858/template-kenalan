@@ -42,7 +42,7 @@
           (ada(m.peran) ? '<p class="kartu__peran">' + esc(m.peran) + '</p>' : '') +
           (tag ? '<ul class="kartu__tag" aria-label="' + esc(label.tag) + '">' + tag + '</ul>' : '') +
           (hobi ? '<ul class="kartu__hobi" aria-label="' + esc(label.hobi) + '">' + hobi + '</ul>' : '') +
-          (ada(m.motto) ? '<p class="kartu__motto" aria-label="' + esc(label.motto) + '">' + esc(m.motto) + '</p>' : '') +
+          (ada(m.motto) ? '<p class="kartu__motto">' + esc(m.motto) + '</p>' : '') +
         '</div>' +
       '</article>'
     );

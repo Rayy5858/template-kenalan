@@ -145,7 +145,7 @@ menjalankan JS), dalam satu blok berkomentar "UBAH DI SINI". `pengaturan.js` jug
    variabel CSS; tidak ada sisa palet malam/kota dari proyek asal.
 5. **Warna tag** ditentukan dari hash teks tag (huruf kecil, tanpa spasi tepi) → tag yang sama selalu
    berwarna sama di semua kartu.
-6. **`label`** hanya untuk `aria-label` daftar tag/hobi (tidak ada judul kecil terlihat; tinggi kartu
+6. **`label`** hanya berisi `tag` dan `hobi` (kunci `peran`/`motto` dihapus setelah review akhir karena tidak berefek), untuk `aria-label` daftar tag/hobi (tidak ada judul kecil terlihat; tinggi kartu
    9:16 tidak berubah). Motto ≤ 80 huruf adalah **anjuran** (tidak dipotong); tes data pengembang
    memeriksa contoh bawaan saja.
 

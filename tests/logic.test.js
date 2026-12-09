@@ -63,13 +63,13 @@ test('tagWarna stabil & dalam rentang', () => {
 
 test('gabungPengaturan', () => {
   const g = L.gabungPengaturan({
-    namaGrup: 'Klub Buku', subjudul: '', label: { peran: 'Jabatan' },
+    namaGrup: 'Klub Buku', subjudul: '', label: { hobi: 'Kegemaran' },
     warna: { utama: 'merah', aksen: '#123456' }, urutkanNama: 'ya',
   });
   assert.equal(g.namaGrup, 'Klub Buku');
   assert.equal(g.subjudul, L.BAWAAN.subjudul);
-  assert.equal(g.label.peran, 'Jabatan');
-  assert.equal(g.label.hobi, 'Hobi');
+  assert.equal(g.label.hobi, 'Kegemaran');
+  assert.equal(g.label.tag, 'Tag');
   assert.equal(g.warna.utama, '#FFC94A');
   assert.equal(g.warna.aksen, '#123456');
   assert.equal(g.urutkanNama, false);
