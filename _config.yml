@@ -1,0 +1,6 @@
+# Pengaturan GitHub Pages: file/folder di bawah ini TIDAK ikut ditampilkan sebagai website.
+exclude:
+  - docs/
+  - tests/
+  - package.json
+  - README.md

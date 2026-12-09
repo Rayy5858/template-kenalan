@@ -1,0 +1,9 @@
+{
+  "name": "template-kenalan",
+  "private": true,
+  "description": "Template website perkenalan anggota grup, gratis (MIT)",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test tests/"
+  }
+}
